@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aschulz714.github.io/alex-schulz/sitemap-index.xml
